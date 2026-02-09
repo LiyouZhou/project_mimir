@@ -1,0 +1,6 @@
+[submodule "any4lerobot"]
+	path = any4lerobot
+	url = git@github.com:LiyouZhou/any4lerobot.git
+[submodule "lerobot"]
+	path = lerobot
+	url = git@github.com:LiyouZhou/lerobot.git
