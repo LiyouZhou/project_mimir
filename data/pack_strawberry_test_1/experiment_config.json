@@ -1,0 +1,10 @@
+{
+  "expt_name": "strawberry3",
+  "mode": "ONE_ARM",
+  "max_rec_time_s": 120.0,
+  "min_acceptable_fps": 29.5,
+  "target_dataset_fps": 30.0,
+  "trim_buffer_s": 0.5,
+  "created_utc": "2026-02-05T15:36:52.551652Z",
+  "schema_version": 2
+}

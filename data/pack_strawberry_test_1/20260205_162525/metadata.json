@@ -1,0 +1,85 @@
+{
+  "experiment_config": {
+    "expt_name": "strawberry3",
+    "mode": "ONE_ARM",
+    "max_rec_time_s": 120.0,
+    "min_acceptable_fps": 29.5,
+    "target_dataset_fps": 30.0,
+    "trim_buffer_s": 0.5,
+    "created_utc": "2026-02-05T15:36:52.551652Z",
+    "schema_version": 2
+  },
+  "session": {
+    "timestamp_iso": "2026-02-05T16:25:34.185277",
+    "status": "RAW",
+    "exit_reason": "manual",
+    "raw_duration_sec": 8.42469072341919,
+    "avg_fps": 60.061552003731975
+  },
+  "camera_info": {
+    "static": {
+      "name": "static",
+      "width": 1280,
+      "height": 720,
+      "negotiated": {
+        "image_width": 1280,
+        "image_height": 720,
+        "fps": 60.0,
+        "fourcc": "\u0016\u0000\u0000\u0000"
+      }
+    },
+    "wrist_r": {
+      "name": "wrist_r",
+      "width": 1280,
+      "height": 720,
+      "negotiated": {
+        "image_width": 1280,
+        "image_height": 720,
+        "fps": 60.0,
+        "fourcc": "\u0016\u0000\u0000\u0000"
+      }
+    }
+  },
+  "trigger_calibration": {
+    "camera_name": "wrist_r",
+    "created_utc": "2026-02-04T22:36:44Z",
+    "states": {
+      "max": {
+        "dx_px": 1131.8157348632812,
+        "capture_image": "cameras/wrist_r/gripper_width/captures/max.png",
+        "timestamp_utc": "2026-02-04T22:36:44Z"
+      },
+      "touch": {
+        "dx_px": 201.8643798828125,
+        "capture_image": "cameras/wrist_r/gripper_width/captures/touch.png",
+        "timestamp_utc": "2026-02-04T22:36:50Z"
+      },
+      "squeeze": {
+        "dx_px": 89.80059814453125,
+        "capture_image": "cameras/wrist_r/gripper_width/captures/squeeze.png",
+        "timestamp_utc": "2026-02-04T22:36:52Z"
+      }
+    },
+    "saved_utc": "2026-02-04T22:36:59Z",
+    "margin_px": 30.0
+  },
+  "capture_stats": {
+    "static": {
+      "count": 506,
+      "duration_sec": 8.4,
+      "avg_fps": 60.13,
+      "jitter_std_ms": 4.29,
+      "max_dt_ms": 35.33,
+      "dropped_frames_est": 2
+    },
+    "wrist_r": {
+      "count": 506,
+      "duration_sec": 8.4,
+      "avg_fps": 60.13,
+      "jitter_std_ms": 4.29,
+      "max_dt_ms": 35.33,
+      "dropped_frames_est": 2
+    }
+  },
+  "processed": true
+}
