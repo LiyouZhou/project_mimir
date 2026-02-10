@@ -1,0 +1,16 @@
+lerobot-train \
+  --policy.path=lerobot/smolvla_base \
+  --dataset.repo_id=liyouzhou/project_mimir_lerobot \
+  --dataset.root=/home/liyouzhou/.cache/huggingface/hub/datasets--liyouzhou--project_mimir_lerobot/snapshots/1fb06ca7716e77864178d1072d95975d0ec64d7c \
+  --batch_size=64 \
+  --steps=20000 \
+  --output_dir=outputs/train/project_mimir_$(date +%Y%m%d_%H%M%S) \
+  --job_name=project_mimir \
+  --policy.device=cuda \
+  --wandb.enable=true \
+  --wandb.project=project_mimir \
+  --wandb.entity "leothemagnificent-university-of-cambridge" \
+  --policy.repo_id=liyouzhou/smolvla_project_mimir \
+  --policy.push_to_hub=true \
+  --policy.private=true \
+  --rename_map='{"observation.images.image": "observation.images.camera1"}'
